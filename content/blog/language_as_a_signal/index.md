@@ -1,9 +1,17 @@
 ---
 title: "What If Language Is Just a Signal?"
+description: "Exploring what happens when you treat tokenized text as a 1D signal and apply an FFT low-pass filter."
 date: 2026-12-23T23:09:35+01:00
 draft: false
 tags: [Signal Processing, Machine Learning, NLP, FFT]
+cover:
+  image: "cover.png"
+  alt: "Editorial visualization of a 133-word topic signal transitioning from cooking (-1) to space (+1), smoothed by an FFT low-pass filter (k ≤ 3) that preserves context across periodic 'pulse' interruptions."
+  caption: "Low-pass FFT filtering (k ≤ 3) smooths out periodic interruptions while preserving the underlying topic transition."
+  relative: true
 ---
+
+![What If Language Is Just a Signal? — Low-pass FFT filtering visualization](cover.png)
 
 Every now and then you have a random idea that turns out to be real math.
 
